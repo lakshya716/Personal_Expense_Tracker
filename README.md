@@ -42,9 +42,9 @@ No external libraries or frameworks are required.
 ## Project Structure
 
 ```text
-personal-expense-tracker-python/
+Personal_Expense_Tracker/
 │
-├── expense_tracker.py
+├── main.py
 ├── README.md
 └── expenses.db
 ```
